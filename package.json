@@ -7,7 +7,11 @@
   "private": true,
   "type": "commonjs",
   "main": "electron/main.js",
-  "upgrade": "pear://5153d3gh8kw14tu67rh7gh3s14r3q4ynpu3nrb9ure8tkug8qe6y",
+  "upgrade": {
+    "production": "pear://5153d3gh8kw14tu67rh7gh3s14r3q4ynpu3nrb9ure8tkug8qe6y",
+    "dev": "pear://hzy48wazh7yndmzj85q5pcd3emjpjnbwuhuq6o7kzm6ejnf3eoso",
+    "provision": "pear://9cmfkfc6f45q4ee93a1n7y5cyjh4fpn1b65ghc8xq5f3d64a18no"
+  },
   "scripts": {
     "start": "electron-forge start -- --no-updates",
     "package": "electron-forge package",
